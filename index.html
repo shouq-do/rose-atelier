@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="lang-ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rose Atelier | Luxury Beauty Salon</title>
+    <meta name="description"
+        content="Rose Atelier — a luxury women's beauty salon offering hair, makeup, skin care, nails, lashes and brows.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ============ NAV ============ -->
+    <header class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#home" class="logo">
+                <span class="logo-mark">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M12 2c1.5 2 2.5 4 2.5 6a2.5 2.5 0 0 1-5 0c0-2 1-4 2.5-6z" />
+                        <path d="M12 12v10M7 22h10" />
+                        <circle cx="12" cy="12" r="3.2" />
+                    </svg>
+                </span>
+                <span class="logo-text"><span class="lang-en">Rose Atelier</span><span class="lang-ar">روز
+                        أتيليه</span></span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a>
+                <a href="#about"><span class="lang-en">About</span><span class="lang-ar">من نحن</span></a>
+                <a href="#services"><span class="lang-en">Services</span><span class="lang-ar">الخدمات</span></a>
+                <a href="#experts"><span class="lang-en">Experts</span><span class="lang-ar">الخبيرات</span></a>
+                <a href="#gallery"><span class="lang-en">Gallery</span><span class="lang-ar">المعرض</span></a>
+                <a href="#contact"><span class="lang-en">Contact</span><span class="lang-ar">تواصل</span></a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="lang-btn" id="langToggle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z" />
+                    </svg>
+                    <span class="lang-en">العربية</span>
+                    <span class="lang-ar">English</span>
+                </button>
+                <a href="#contact" class="btn btn-primary nav-cta">
+                    <span class="lang-en">Visit Us</span>
+                    <span class="lang-ar">زوروا صالوننا</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <svg id="menuIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M3 6h18M3 12h18M3 18h18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-panel" id="mobilePanel">
+            <ul>
+                <li><a href="#home"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a></li>
+                <li><a href="#about"><span class="lang-en">About</span><span class="lang-ar">من نحن</span></a></li>
+                <li><a href="#services"><span class="lang-en">Services</span><span class="lang-ar">الخدمات</span></a>
+                </li>
+                <li><a href="#experts"><span class="lang-en">Experts</span><span class="lang-ar">الخبيرات</span></a>
+                </li>
+                <li><a href="#gallery"><span class="lang-en">Gallery</span><span class="lang-ar">المعرض</span></a></li>
+                <li><a href="#contact"><span class="lang-en">Contact</span><span class="lang-ar">تواصل</span></a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+        <div class="hero-orb hero-orb--1"></div>
+        <div class="hero-orb hero-orb--2"></div>
+        <div class="hero-orb hero-orb--3"></div>
+        <svg class="hero-ring" viewBox="0 0 100 100" fill="none">
+            <circle cx="50" cy="50" r="46" stroke="var(--gold)" stroke-width="1" stroke-dasharray="4 8" />
+        </svg>
+
+        <div class="container">
+            <div class="hero-inner reveal is-visible">
+                <div class="hero-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z" />
+                    </svg>
+                    <span class="eyebrow" style="border:none; padding:0;"><span class="lang-en">Luxury Beauty
+                            Salon</span><span class="lang-ar">صالون تجميل فاخر</span></span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="lang-en">Where Beauty<br><span class="accent">Meets Elegance</span></span>
+                    <span class="lang-ar">حيث يلتقي الجمال<br><span class="accent">بالأناقة</span></span>
+                </h1>
+
+                <svg class="hero-ribbon" viewBox="0 0 200 30" fill="none">
+                    <path d="M2 15 C 40 -5, 60 35, 100 15 S 160 -5, 198 15" stroke="var(--gold)" stroke-width="2"
+                        stroke-linecap="round" />
+                </svg>
+
+                <p class="hero-desc">
+                    <span class="lang-en">An intimate sanctuary for hair, skin and beauty — crafted for women who expect
+                        nothing less than exceptional artistry, gentle care and quiet luxury.</span>
+                    <span class="lang-ar">ملاذ فاخر للعناية بالشعر والبشرة والجمال — صُمم للمرأة التي لا تقبل إلا
+                        بالإتقان والرقي والعناية الفائقة.</span>
+                </p>
+
+                <div class="hero-actions">
+                    <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="btn btn-primary">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z" />
+                        </svg>
+                        <span class="lang-en">WhatsApp Us</span>
+                        <span class="lang-ar">تواصلي عبر واتساب</span>
+                    </a>
+                    <a href="tel:+966500000000" class="btn btn-outline">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path
+                                d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 3a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c1 .4 2 .6 3 .7a2 2 0 0 1 1.7 2z" />
+                        </svg>
+                        <span class="lang-en">Call Now</span>
+                        <span class="lang-ar">اتصلي الآن</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="hero-stat"><b>+12</b><span class="lang-en">Years of Craft</span><span
+                            class="lang-ar">سنوات خبرة</span></div>
+                    <div class="hero-sep"></div>
+                    <div class="hero-stat"><b>6</b><span class="lang-en">Specialist Experts</span><span
+                            class="lang-ar">خبيرات متخصصات</span></div>
+                    <div class="hero-sep"></div>
+                    <div class="hero-stat"><b>5000+</b><span class="lang-en">Radiant Clients</span><span
+                            class="lang-ar">عميلة سعيدة</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section section--white">
+        <div class="container">
+            <div class="about-grid">
+                <div class="reveal">
+                    <span class="eyebrow"><span class="lang-en">About Rose Atelier</span><span class="lang-ar">عن روز
+                            أتيليه</span></span>
+                    <h2 class="about-title">
+                        <span class="lang-en">A Sanctuary Designed<br>Around <em class="accent"
+                                style="font-style:italic;">You</em></span>
+                        <span class="lang-ar">ملاذ صُمم خصيصًا<br><em class="accent" style="font-style:normal;">من
+                                أجلكِ</em></span>
+                    </h2>
+                    <p class="about-copy">
+                        <span class="lang-en">Nestled in a soft, sunlit space, Rose Atelier blends timeless elegance
+                            with modern artistry. Every treatment is a ritual — thoughtfully paced, beautifully
+                            finished, and delivered by hands that treat your beauty as their craft.</span>
+                        <span class="lang-ar">في مساحة هادئة ومشرقة، يمزج روز أتيليه بين الأناقة الخالدة والفن الحديث.
+                            كل جلسة هي طقس متكامل — بخطى مدروسة ولمسة نهائية ساحرة، تُقدَّم بأيادٍ تعتبر جمالكِ فنًا
+                            يستحق العناية.</span>
+                    </p>
+
+                    <div class="feature-grid">
+                        <div class="feature reveal d1">
+                            <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <path d="M6 3h12l4 6-10 12L2 9z" />
+                                    <path d="M11 3 8 9l4 12 4-12-3-6M2 9h20" />
+                                </svg></div>
+                            <div>
+                                <h4><span class="lang-en">Premium Products</span><span class="lang-ar">منتجات
+                                        فاخرة</span></h4>
+                                <p><span class="lang-en">Only the finest formulas touch your skin and hair.</span><span
+                                        class="lang-ar">نستخدم أرقى المنتجات العالمية لبشرتك وشعرك.</span></p>
+                            </div>
+                        </div>
+                        <div class="feature reveal d2">
+                            <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <path
+                                        d="M11 14v-2a3 3 0 0 1 6 0v3a5 5 0 0 1-5 5H9a6 6 0 0 1-6-6V9a3 3 0 0 1 6 0v1" />
+                                    <path d="M14 12v-1a3 3 0 0 1 6 0v1" />
+                                </svg></div>
+                            <div>
+                                <h4><span class="lang-en">Gentle Expertise</span><span class="lang-ar">لمسة خبيرة
+                                        وناعمة</span></h4>
+                                <p><span class="lang-en">Specialists trained in the art of luxury beauty.</span><span
+                                        class="lang-ar">خبيرات مدربات على أعلى مستوى من الاحترافية.</span></p>
+                            </div>
+                        </div>
+                        <div class="feature reveal d3">
+                            <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z" />
+                                </svg></div>
+                            <div>
+                                <h4><span class="lang-en">Tailored Rituals</span><span class="lang-ar">جلسات مخصصة
+                                        لكِ</span></h4>
+                                <p><span class="lang-en">Every service is personalised to you, always.</span><span
+                                        class="lang-ar">كل خدمة تُصمم خصيصًا لتناسب احتياجاتك.</span></p>
+                            </div>
+                        </div>
+                        <div class="feature reveal d4">
+                            <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z" />
+                                    <path d="m9 12 2 2 4-4" />
+                                </svg></div>
+                            <div>
+                                <h4><span class="lang-en">Pristine Hygiene</span><span class="lang-ar">نظافة وسلامة
+                                        تامة</span></h4>
+                                <p><span class="lang-en">Immaculate tools and spaces, always sanitised.</span><span
+                                        class="lang-ar">أدوات ومساحات معقّمة بأعلى المعايير دائمًا.</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal d2">
+                    <div class="card quote-card">
+                        <div class="hero-orb"></div>
+                        <svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <path
+                                d="M7 8a3 3 0 0 0-3 3v5h5v-5H6a2 2 0 0 1 2-2zM17 8a3 3 0 0 0-3 3v5h5v-5h-3a2 2 0 0 1 2-2z" />
+                        </svg>
+                        <p class="quote-text">
+                            <span class="lang-en">"Beauty is an art, and every woman deserves a masterpiece."</span>
+                            <span class="lang-ar">"الجمال فن، وكل امرأة تستحق تحفة فنية تليق بها."</span>
+                        </p>
+                        <div class="divider" style="margin:30px 0;"></div>
+                        <div class="quote-stats">
+                            <div><b>98%</b><span><span class="lang-en">Client Satisfaction</span><span
+                                        class="lang-ar">رضا العميلات</span></span></div>
+                            <div><b>20+</b><span><span class="lang-en">Signature Rituals</span><span
+                                        class="lang-ar">خدمة مميزة</span></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section section--blush">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow"><span class="lang-en">Our Services</span><span
+                        class="lang-ar">خدماتنا</span></span>
+                <h2 class="section-title"><span class="lang-en">Rituals of <span
+                            class="accent">Radiance</span></span><span class="lang-ar">طقوس <span
+                            class="accent">التألق</span></span></h2>
+                <p class="section-sub"><span class="lang-en">A curated menu of treatments, each performed with precision
+                        and love.</span><span class="lang-ar">قائمة منتقاة من الخدمات، تُقدَّم بدقة وشغف في كل
+                        تفصيلة.</span></p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card service-card reveal d1">
+                    <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <circle cx="6" cy="6" r="3" />
+                            <circle cx="6" cy="18" r="3" />
+                            <path d="M20 4 8.5 15.5M14.5 14.5 20 20M8.5 8.5 12 12" />
+                        </svg></div>
+                    <h3><span class="lang-en">Hair</span><span class="lang-ar">الشعر</span></h3>
+                    <p><span class="lang-en">Cut, colour and restorative care.</span><span class="lang-ar">قص، تلوين،
+                            وعناية متكاملة بالشعر.</span></p>
+                    <ul class="service-list">
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Hair Coloring</span><span class="lang-ar">تلوين الشعر</span>
+                        </li>
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Haircut</span><span class="lang-ar">قص الشعر</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Hair Styling</span><span class="lang-ar">تصفيف الشعر</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Keratin Treatment</span><span class="lang-ar">علاج
+                                الكيراتين</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Protein Treatment</span><span class="lang-ar">علاج
+                                البروتين</span></li>
+                    </ul>
+                </div>
+
+                <div class="card service-card reveal d2">
+                    <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <path d="M15 4 20 9l-9.5 9.5a3 3 0 0 1-2.1.9H5v-3.4a3 3 0 0 1 .9-2.1z" />
+                            <path d="m14 6 4 4" />
+                        </svg></div>
+                    <h3><span class="lang-en">Makeup</span><span class="lang-ar">المكياج</span></h3>
+                    <p><span class="lang-en">Timeless looks for every occasion.</span><span class="lang-ar">إطلالات
+                            خالدة تناسب كل مناسبة.</span></p>
+                    <ul class="service-list">
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Bridal Makeup</span><span class="lang-ar">مكياج عرائس</span>
+                        </li>
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Soft Makeup</span><span class="lang-ar">مكياج ناعم</span></li>
+                    </ul>
+                </div>
+
+                <div class="card service-card reveal d3">
+                    <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z" />
+                        </svg></div>
+                    <h3><span class="lang-en">Skin Care</span><span class="lang-ar">العناية بالبشرة</span></h3>
+                    <p><span class="lang-en">Deep hydration and radiant glow.</span><span class="lang-ar">ترطيب عميق
+                            وإشراقة طبيعية.</span></p>
+                    <ul class="service-list">
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Facial</span><span class="lang-ar">تنظيف بشرة</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Hydrafacial</span><span class="lang-ar">هايدرافيشل</span></li>
+                    </ul>
+                </div>
+
+                <div class="card service-card reveal d1">
+                    <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <path
+                                d="M8 13V6a2 2 0 1 1 4 0v6M12 12V4a2 2 0 1 1 4 0v8M16 12.5V6a2 2 0 1 1 4 0v8a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.5l-2.5-4.5a1.7 1.7 0 0 1 2.8-1.9L8 13" />
+                        </svg></div>
+                    <h3><span class="lang-en">Nails</span><span class="lang-ar">الأظافر</span></h3>
+                    <p><span class="lang-en">Polished perfection, tip to toe.</span><span class="lang-ar">أناقة متكاملة
+                            من الأظافر لأصابع القدم.</span></p>
+                    <ul class="service-list">
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Manicure</span><span class="lang-ar">مانيكير</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Pedicure</span><span class="lang-ar">بديكير</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Gel Polish</span><span class="lang-ar">جل بوليش</span></li>
+                    </ul>
+                </div>
+
+                <div class="card service-card reveal d2">
+                    <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z" />
+                            <circle cx="12" cy="12" r="3" />
+                        </svg></div>
+                    <h3><span class="lang-en">Eyelashes</span><span class="lang-ar">الرموش</span></h3>
+                    <p><span class="lang-en">Effortless, wide-awake eyes.</span><span class="lang-ar">عيون ساحرة بلمسة
+                            طبيعية.</span></p>
+                    <ul class="service-list">
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Lash Lift</span><span class="lang-ar">لفت الرموش</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Extensions</span><span class="lang-ar">تركيب رموش</span></li>
+                    </ul>
+                </div>
+
+                <div class="card service-card reveal d3">
+                    <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <path d="M3 15c3-6 6-8 10-8m8 3c-2-1.5-5-2-8-1" />
+                        </svg></div>
+                    <h3><span class="lang-en">Eyebrows</span><span class="lang-ar">الحواجب</span></h3>
+                    <p><span class="lang-en">Framed to perfection.</span><span class="lang-ar">تحديد مثالي يبرز جمال
+                            ملامحك.</span></p>
+                    <ul class="service-list">
+                        <li><svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="3" />
+                            </svg><span class="lang-en">Brow Shaping</span><span class="lang-ar">تحديد الحواجب</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EXPERTS ============ -->
+    <section id="experts" class="section section--white">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow"><span class="lang-en">Meet The Artists</span><span class="lang-ar">تعرّفي على
+                        الخبيرات</span></span>
+                <h2 class="section-title"><span class="lang-en">Our <span class="accent">Experts</span></span><span
+                        class="lang-ar">فريقنا من <span class="accent">الخبيرات</span></span></h2>
+                <p class="section-sub"><span class="lang-en">Seasoned hands, refined technique, genuine
+                        care.</span><span class="lang-ar">أيادٍ ماهرة، تقنيات متقنة، وعناية صادقة.</span></p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card expert-card reveal d1">
+                    <div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="8" r="4" />
+                            <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" />
+                        </svg></div>
+                    <h3><span class="lang-en">Layla Al-Harbi</span><span class="lang-ar">ليلى الحربي</span></h3>
+                    <p class="expert-role"><span class="lang-en">Senior Hair Stylist & Colorist</span><span
+                            class="lang-ar">كبيرة مصففات ومختصة ألوان الشعر</span></p>
+                    <div class="divider" style="margin:16px 0;"></div>
+                    <p class="expert-years"><span class="lang-en">12 Years of Experience</span><span class="lang-ar">12
+                            سنة خبرة</span></p>
+                </div>
+
+                <div class="card expert-card reveal d2">
+                    <div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="8" r="4" />
+                            <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" />
+                        </svg></div>
+                    <h3><span class="lang-en">Noura Al-Qahtani</span><span class="lang-ar">نورة القحطاني</span></h3>
+                    <p class="expert-role"><span class="lang-en">Bridal Makeup Artist</span><span class="lang-ar">خبيرة
+                            مكياج العرائس</span></p>
+                    <div class="divider" style="margin:16px 0;"></div>
+                    <p class="expert-years"><span class="lang-en">9 Years of Experience</span><span class="lang-ar">9
+                            سنوات خبرة</span></p>
+                </div>
+
+                <div class="card expert-card reveal d3">
+                    <div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="8" r="4" />
+                            <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" />
+                        </svg></div>
+                    <h3><span class="lang-en">Reem Al-Otaibi</span><span class="lang-ar">ريم العتيبي</span></h3>
+                    <p class="expert-role"><span class="lang-en">Skin Care & Facial Specialist</span><span
+                            class="lang-ar">أخصائية العناية بالبشرة</span></p>
+                    <div class="divider" style="margin:16px 0;"></div>
+                    <p class="expert-years"><span class="lang-en">8 Years of Experience</span><span class="lang-ar">8
+                            سنوات خبرة</span></p>
+                </div>
+
+                <div class="card expert-card reveal d1">
+                    <div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="8" r="4" />
+                            <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" />
+                        </svg></div>
+                    <h3><span class="lang-en">Sara Al-Dossari</span><span class="lang-ar">سارة الدوسري</span></h3>
+                    <p class="expert-role"><span class="lang-en">Nail Artist</span><span class="lang-ar">فنانة
+                            أظافر</span></p>
+                    <div class="divider" style="margin:16px 0;"></div>
+                    <p class="expert-years"><span class="lang-en">6 Years of Experience</span><span class="lang-ar">6
+                            سنوات خبرة</span></p>
+                </div>
+
+                <div class="card expert-card reveal d2">
+                    <div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="8" r="4" />
+                            <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" />
+                        </svg></div>
+                    <h3><span class="lang-en">Hind Al-Mutairi</span><span class="lang-ar">هند المطيري</span></h3>
+                    <p class="expert-role"><span class="lang-en">Lash & Brow Specialist</span><span
+                            class="lang-ar">أخصائية رموش وحواجب</span></p>
+                    <div class="divider" style="margin:16px 0;"></div>
+                    <p class="expert-years"><span class="lang-en">7 Years of Experience</span><span class="lang-ar">7
+                            سنوات خبرة</span></p>
+                </div>
+
+                <div class="card expert-card reveal d3">
+                    <div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="8" r="4" />
+                            <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" />
+                        </svg></div>
+                    <h3><span class="lang-en">Aisha Al-Shammari</span><span class="lang-ar">عائشة الشمري</span></h3>
+                    <p class="expert-role"><span class="lang-en">Keratin & Hair Treatment Expert</span><span
+                            class="lang-ar">خبيرة علاجات الكيراتين والشعر</span></p>
+                    <div class="divider" style="margin:16px 0;"></div>
+                    <p class="expert-years"><span class="lang-en">10 Years of Experience</span><span class="lang-ar">10
+                            سنوات خبرة</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="section section--blush">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow"><span class="lang-en">Gallery</span><span class="lang-ar">المعرض</span></span>
+                <h2 class="section-title"><span class="lang-en">A Glimpse <span class="accent">Inside</span></span><span
+                        class="lang-ar">لمحة من <span class="accent">أجواء الصالون</span></span></h2>
+                <p class="section-sub"><span class="lang-en">Our full photo gallery is coming soon.</span><span
+                        class="lang-ar">معرض الصور الكامل قريبًا بإذن الله.</span></p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-tile reveal d1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <circle cx="9" cy="9" r="2" />
+                        <path d="m21 15-5-5L5 21" />
+                    </svg><span><span class="lang-en">Future Salon Image</span><span class="lang-ar">صورة الصالون
+                            قريبًا</span></span></div>
+                <div class="gallery-tile reveal d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <circle cx="9" cy="9" r="2" />
+                        <path d="m21 15-5-5L5 21" />
+                    </svg><span><span class="lang-en">Future Salon Image</span><span class="lang-ar">صورة الصالون
+                            قريبًا</span></span></div>
+                <div class="gallery-tile reveal d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <circle cx="9" cy="9" r="2" />
+                        <path d="m21 15-5-5L5 21" />
+                    </svg><span><span class="lang-en">Future Salon Image</span><span class="lang-ar">صورة الصالون
+                            قريبًا</span></span></div>
+                <div class="gallery-tile reveal d4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <circle cx="9" cy="9" r="2" />
+                        <path d="m21 15-5-5L5 21" />
+                    </svg><span><span class="lang-en">Future Salon Image</span><span class="lang-ar">صورة الصالون
+                            قريبًا</span></span></div>
+                <div class="gallery-tile reveal d1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <circle cx="9" cy="9" r="2" />
+                        <path d="m21 15-5-5L5 21" />
+                    </svg><span><span class="lang-en">Future Salon Image</span><span class="lang-ar">صورة الصالون
+                            قريبًا</span></span></div>
+                <div class="gallery-tile reveal d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <circle cx="9" cy="9" r="2" />
+                        <path d="m21 15-5-5L5 21" />
+                    </svg><span><span class="lang-en">Future Salon Image</span><span class="lang-ar">صورة الصالون
+                            قريبًا</span></span></div>
+                <div class="gallery-tile reveal d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <circle cx="9" cy="9" r="2" />
+                        <path d="m21 15-5-5L5 21" />
+                    </svg><span><span class="lang-en">Future Salon Image</span><span class="lang-ar">صورة الصالون
+                            قريبًا</span></span></div>
+                <div class="gallery-tile reveal d4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <circle cx="9" cy="9" r="2" />
+                        <path d="m21 15-5-5L5 21" />
+                    </svg><span><span class="lang-en">Future Salon Image</span><span class="lang-ar">صورة الصالون
+                            قريبًا</span></span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section id="testimonials" class="section section--white">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow"><span class="lang-en">Testimonials</span><span class="lang-ar">آراء
+                        عميلاتنا</span></span>
+                <h2 class="section-title"><span class="lang-en">Loved by <span class="accent">Our
+                            Clients</span></span><span class="lang-ar">ثقة <span class="accent">عميلاتنا</span></span>
+                </h2>
+            </div>
+
+            <div class="grid-3">
+                <div class="card testimonial-card reveal d1">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text"><span class="lang-en">Absolutely magical experience — felt like royalty
+                            from start to finish.</span><span class="lang-ar">تجربة ساحرة حقًا — شعرت وكأنني ملكة من
+                            البداية للنهاية.</span></p>
+                    <div class="divider" style="margin:18px 0;"></div>
+                    <p class="testimonial-name"><span class="lang-en">Fatimah A.</span><span class="lang-ar">فاطمة
+                            أ.</span></p>
+                </div>
+                <div class="card testimonial-card reveal d2">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text"><span class="lang-en">The best bridal makeup I could have asked for on
+                            my special day.</span><span class="lang-ar">أفضل مكياج عروس يمكن أن أطلبه في يومي
+                            المميز.</span></p>
+                    <div class="divider" style="margin:18px 0;"></div>
+                    <p class="testimonial-name"><span class="lang-en">Mona S.</span><span class="lang-ar">منى س.</span>
+                    </p>
+                </div>
+                <div class="card testimonial-card reveal d3">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text"><span class="lang-en">My hair has never looked healthier after their
+                            keratin treatment.</span><span class="lang-ar">شعري لم يبدُ بهذه الصحة من قبل بعد جلسة
+                            الكيراتين.</span></p>
+                    <div class="divider" style="margin:18px 0;"></div>
+                    <p class="testimonial-name"><span class="lang-en">Dana K.</span><span class="lang-ar">دانة ك.</span>
+                    </p>
+                </div>
+                <div class="card testimonial-card reveal d1">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text"><span class="lang-en">Elegant salon, professional staff, stunning
+                            results every time.</span><span class="lang-ar">صالون أنيق، طاقم محترف، ونتائج مبهرة في كل
+                            زيارة.</span></p>
+                    <div class="divider" style="margin:18px 0;"></div>
+                    <p class="testimonial-name"><span class="lang-en">Lama M.</span><span class="lang-ar">لمى م.</span>
+                    </p>
+                </div>
+                <div class="card testimonial-card reveal d2">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text"><span class="lang-en">The hydrafacial left my skin glowing for
+                            weeks.</span><span class="lang-ar">جلسة الهايدرافيشل تركت بشرتي مشرقة لأسابيع.</span></p>
+                    <div class="divider" style="margin:18px 0;"></div>
+                    <p class="testimonial-name"><span class="lang-en">Reem T.</span><span class="lang-ar">ريم ط.</span>
+                    </p>
+                </div>
+                <div class="card testimonial-card reveal d3">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text"><span class="lang-en">A true luxury escape in the heart of the
+                            city.</span><span class="lang-ar">ملاذ فاخر حقيقي في قلب المدينة.</span></p>
+                    <div class="divider" style="margin:18px 0;"></div>
+                    <p class="testimonial-name"><span class="lang-en">Nadia H.</span><span class="lang-ar">نادية
+                            هـ.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact-section">
+        <div class="hero-orb"
+            style="top:0; right:0; width:320px; height:320px; background:radial-gradient(circle, rgba(227,156,182,0.4), transparent 70%);">
+        </div>
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow"><span class="lang-en">Get In Touch</span><span class="lang-ar">تواصلي
+                        معنا</span></span>
+                <h2 class="section-title"><span class="lang-en">Visit <span class="accent">Rose
+                            Atelier</span></span><span class="lang-ar">زوري <span class="accent">روز
+                            أتيليه</span></span></h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-cards reveal d1">
+                    <a href="tel:+966500000000" class="card contact-card">
+                        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <path
+                                    d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 3a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c1 .4 2 .6 3 .7a2 2 0 0 1 1.7 2z" />
+                            </svg></div>
+                        <div>
+                            <p class="label"><span class="lang-en">Phone</span><span class="lang-ar">الهاتف</span></p>
+                            <p class="value" dir="ltr">+966 50 000 0000</p>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="card contact-card">
+                        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z" />
+                            </svg></div>
+                        <div>
+                            <p class="label"><span class="lang-en">WhatsApp</span><span class="lang-ar">واتساب</span>
+                            </p>
+                            <p class="value" dir="ltr">+966 50 000 0000</p>
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/roseatelier.sa" target="_blank" rel="noopener"
+                        class="card contact-card">
+                        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" />
+                            </svg></div>
+                        <div>
+                            <p class="label"><span class="lang-en">Instagram</span><span class="lang-ar">إنستغرام</span>
+                            </p>
+                            <p class="value">@roseatelier.sa</p>
+                        </div>
+                    </a>
+                    <a href="https://snapchat.com/add/roseatelier" target="_blank" rel="noopener"
+                        class="card contact-card">
+                        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <path
+                                    d="M12 3c3 0 5 2.2 5 5.2 0 1.6-.2 2.7 0 3.4.3.9 1.8 1.4 2.5 1.7.3.1.3.6-.1.8-.6.3-1.3.4-1.6.9-.2.4 0 .9-.3 1.3-.4.5-1.6.3-2.2.6-.6.3-.8 1.2-2.2 1.2-1.3 0-1.7-.9-2.3-1.2-.7-.3-1.9 0-2.2-.6-.3-.4-.1-1-.3-1.3-.3-.5-1-.6-1.6-.9-.4-.2-.4-.7-.1-.8.7-.3 2.2-.8 2.5-1.7.2-.7 0-1.9 0-3.4C9 5.2 9 3 12 3z" />
+                            </svg></div>
+                        <div>
+                            <p class="label"><span class="lang-en">Snapchat</span><span class="lang-ar">سناب شات</span>
+                            </p>
+                            <p class="value">@roseatelier</p>
+                        </div>
+                    </a>
+                    <a href="https://tiktok.com/@roseatelier" target="_blank" rel="noopener"
+                        class="card contact-card span-2">
+                        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <path d="M16 3v10.5a3.5 3.5 0 1 1-3.5-3.5" />
+                                <path d="M16 3c.5 2.3 2.2 4 4.5 4.3V10c-1.7 0-3.2-.5-4.5-1.4" />
+                            </svg></div>
+                        <div>
+                            <p class="label"><span class="lang-en">TikTok</span><span class="lang-ar">تيك توك</span></p>
+                            <p class="value">@roseatelier</p>
+                        </div>
+                    </a>
+
+                    <div class="card contact-card span-2" style="flex-direction:column; align-items:stretch;">
+                        <div style="display:flex; align-items:center; gap:16px; margin-bottom:16px;">
+                            <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <circle cx="12" cy="12" r="9" />
+                                    <path d="M12 7v5l3 3" />
+                                </svg></div>
+                            <h4 style="font-family:'Cormorant Garamond',serif; font-size:21px; margin:0;"><span
+                                    class="lang-en">Business Hours</span><span class="lang-ar">ساعات العمل</span></h4>
+                        </div>
+                        <div class="hours-row"><span><span class="lang-en">Saturday – Thursday</span><span
+                                    class="lang-ar">السبت – الخميس</span></span><b>10:00 AM – 10:00 PM</b></div>
+                        <div class="hours-row"><span><span class="lang-en">Friday</span><span
+                                    class="lang-ar">الجمعة</span></span><b>4:00 PM – 10:00 PM</b></div>
+                    </div>
+                </div>
+
+                <div class="reveal d2">
+                    <div class="card map-card">
+                        <div class="map-inner">
+                            <div class="map-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z" />
+                                    <circle cx="12" cy="9" r="2.4" />
+                                </svg></div>
+                            <p class="map-title"><span class="lang-en">Google Maps</span><span class="lang-ar">خرائط
+                                    جوجل</span></p>
+                            <p class="map-sub"><span class="lang-en">Map location coming soon</span><span
+                                    class="lang-ar">سيتم إضافة الموقع على الخريطة قريبًا</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <path d="M12 2c1.5 2 2.5 4 2.5 6a2.5 2.5 0 0 1-5 0c0-2 1-4 2.5-6z" />
+                                <path d="M12 12v10M7 22h10" />
+                                <circle cx="12" cy="12" r="3.2" />
+                            </svg></span>
+                        <span class="logo-text"><span class="lang-en">Rose Atelier</span><span class="lang-ar">روز
+                                أتيليه</span></span>
+                    </div>
+                    <p class="footer-desc"><span class="lang-en">A luxury beauty salon dedicated to elegant,
+                            personalised care for hair, skin, makeup and more.</span><span class="lang-ar">صالون تجميل
+                            فاخر مخصص لتقديم عناية أنيقة وشخصية للشعر والبشرة والمكياج وأكثر.</span></p>
+                </div>
+                <div>
+                    <h4><span class="lang-en">Quick Links</span><span class="lang-ar">روابط سريعة</span></h4>
+                    <div class="footer-links">
+                        <a href="#home"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a>
+                        <a href="#about"><span class="lang-en">About</span><span class="lang-ar">من نحن</span></a>
+                        <a href="#services"><span class="lang-en">Services</span><span
+                                class="lang-ar">الخدمات</span></a>
+                        <a href="#experts"><span class="lang-en">Experts</span><span class="lang-ar">الخبيرات</span></a>
+                        <a href="#gallery"><span class="lang-en">Gallery</span><span class="lang-ar">المعرض</span></a>
+                        <a href="#contact"><span class="lang-en">Contact</span><span class="lang-ar">تواصل</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4><span class="lang-en">Follow Us</span><span class="lang-ar">تابعينا</span></h4>
+                    <div class="social-row">
+                        <a href="https://instagram.com/roseatelier.sa" target="_blank" rel="noopener"
+                            class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" />
+                            </svg></a>
+                        <a href="https://snapchat.com/add/roseatelier" target="_blank" rel="noopener"
+                            class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <path
+                                    d="M12 3c3 0 5 2.2 5 5.2 0 1.6-.2 2.7 0 3.4.3.9 1.8 1.4 2.5 1.7.3.1.3.6-.1.8-.6.3-1.3.4-1.6.9-.2.4 0 .9-.3 1.3-.4.5-1.6.3-2.2.6-.6.3-.8 1.2-2.2 1.2-1.3 0-1.7-.9-2.3-1.2-.7-.3-1.9 0-2.2-.6-.3-.4-.1-1-.3-1.3-.3-.5-1-.6-1.6-.9-.4-.2-.4-.7-.1-.8.7-.3 2.2-.8 2.5-1.7.2-.7 0-1.9 0-3.4C9 5.2 9 3 12 3z" />
+                            </svg></a>
+                        <a href="https://tiktok.com/@roseatelier" target="_blank" rel="noopener"
+                            class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <path d="M16 3v10.5a3.5 3.5 0 1 1-3.5-3.5" />
+                                <path d="M16 3c.5 2.3 2.2 4 4.5 4.3V10c-1.7 0-3.2-.5-4.5-1.4" />
+                            </svg></a>
+                        <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="social-icon"><svg
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z" />
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="lang-en">© 2026 Rose Atelier. All Rights Reserved.</span>
+                <span class="lang-ar">© 2026 روز أتيليه. جميع الحقوق محفوظة.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lucide) { lucide.createIcons(); }
+
+            var nav = document.getElementById('nav');
+            window.addEventListener('scroll', function () {
+                nav.classList.toggle('is-scrolled', window.scrollY > 18);
+            });
+
+            var menuToggle = document.getElementById('menuToggle');
+            var mobilePanel = document.getElementById('mobilePanel');
+            menuToggle.addEventListener('click', function () {
+                mobilePanel.classList.toggle('is-open');
+            });
+            document.querySelectorAll('#mobilePanel a').forEach(function (a) {
+                a.addEventListener('click', function () { mobilePanel.classList.remove('is-open'); });
+            });
+
+            var langToggle = document.getElementById('langToggle');
+            var htmlEl = document.documentElement;
+            function setLang(lang) {
+                if (lang === 'ar') {
+                    htmlEl.classList.remove('lang-en'); htmlEl.classList.add('lang-ar');
+                    htmlEl.setAttribute('lang', 'ar'); htmlEl.setAttribute('dir', 'rtl');
+                } else {
+                    htmlEl.classList.remove('lang-ar'); htmlEl.classList.add('lang-en');
+                    htmlEl.setAttribute('lang', 'en'); htmlEl.setAttribute('dir', 'ltr');
+                }
+                try { localStorage.setItem('rose-atelier-lang', lang); } catch (e) { }
+            }
+            langToggle.addEventListener('click', function () {
+                var current = htmlEl.classList.contains('lang-ar') ? 'ar' : 'en';
+                setLang(current === 'ar' ? 'en' : 'ar');
+            });
+            try {
+                var saved = localStorage.getItem('rose-atelier-lang');
+                if (saved) { setLang(saved); }
+            } catch (e) { }
+
+            var revealEls = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                var io = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
+                    });
+                }, { threshold: 0.12 });
+                revealEls.forEach(function (el) { io.observe(el); });
+            } else {
+                revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+            }
+        });
+    </script>
+</body>
+
+</html>
